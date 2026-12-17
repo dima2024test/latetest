@@ -212,6 +212,10 @@
         <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
+        <apexClass>PharosQaTracePageController</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>Triton</apexClass>
         <enabled>false</enabled>
     </classAccesses>
@@ -9085,6 +9089,10 @@
     <layoutAssignments>
         <layout>Triton_Error_Data__c-Triton Error Data Layout</layout>
     </layoutAssignments>
+    <pageAccesses>
+        <apexPage>PharosQaTracePage</apexPage>
+        <enabled>false</enabled>
+    </pageAccesses>
     <pageAccesses>
         <apexPage>pharos__Admin</apexPage>
         <enabled>false</enabled>
