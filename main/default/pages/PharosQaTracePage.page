@@ -1,1 +1,1 @@
-<apex:page controller="PharosQaTracePageController">Invoice total: {!total}</apex:page>
+<apex:page controller="PharosQaTracePageController" action="{!go}">Invoice total: {!total}</apex:page>

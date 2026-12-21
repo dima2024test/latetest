@@ -1,8 +1,9 @@
 public with sharing class PharosQaTracePageController {
+    public PageReference go() {
+        PharosQaTraceAsync.run();
+        return null;
+    }
     public Decimal getTotal() {
-        Decimal total = PharosQaTraceDemo.calculateInvoiceTotal(1250.00, 6);
-        Integer qaDivisor = 0;
-        Decimal perItem = total / qaDivisor; // v6: changed after trace
-        return perItem;
+        return PharosQaTraceDemo.calculateInvoiceTotal(1250.00, 6); // v7: async error
     }
 }
