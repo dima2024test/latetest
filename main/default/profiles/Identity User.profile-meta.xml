@@ -204,6 +204,10 @@
         <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
+        <apexClass>PharosQaTraceAsync</apexClass>
+        <enabled>false</enabled>
+    </classAccesses>
+    <classAccesses>
         <apexClass>PharosQaTraceDemo</apexClass>
         <enabled>false</enabled>
     </classAccesses>
